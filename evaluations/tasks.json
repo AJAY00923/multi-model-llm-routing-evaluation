@@ -1,0 +1,252 @@
+[
+  {
+    "id": "E01",
+    "task": "extract",
+    "text": "Vendor confirmation: SKU-001; quantity: 25.",
+    "expected": {
+      "sku": "SKU-001",
+      "quantity": 25
+    }
+  },
+  {
+    "id": "E02",
+    "task": "extract",
+    "text": "Vendor confirmation: SKU-002; quantity: 50.",
+    "expected": {
+      "sku": "SKU-002",
+      "quantity": 50
+    }
+  },
+  {
+    "id": "E03",
+    "task": "extract",
+    "text": "Vendor confirmation: SKU-003; quantity: 75.",
+    "expected": {
+      "sku": "SKU-003",
+      "quantity": 75
+    }
+  },
+  {
+    "id": "E04",
+    "task": "extract",
+    "text": "Vendor confirmation: SKU-004; quantity: 100.",
+    "expected": {
+      "sku": "SKU-004",
+      "quantity": 100
+    }
+  },
+  {
+    "id": "E05",
+    "task": "extract",
+    "text": "Vendor confirmation: SKU-005; quantity: 125.",
+    "expected": {
+      "sku": "SKU-005",
+      "quantity": 125
+    }
+  },
+  {
+    "id": "E06",
+    "task": "extract",
+    "text": "Vendor confirmation: SKU-006; quantity: 150.",
+    "expected": {
+      "sku": "SKU-006",
+      "quantity": 150
+    }
+  },
+  {
+    "id": "E07",
+    "task": "extract",
+    "text": "Vendor confirmation: SKU-007; quantity: 175.",
+    "expected": {
+      "sku": "SKU-007",
+      "quantity": 175
+    }
+  },
+  {
+    "id": "E08",
+    "task": "extract",
+    "text": "Vendor confirmation: SKU-008; quantity: 200.",
+    "expected": {
+      "sku": "SKU-008",
+      "quantity": 200
+    }
+  },
+  {
+    "id": "E09",
+    "task": "extract",
+    "text": "Vendor confirmation: SKU-009; quantity: 225.",
+    "expected": {
+      "sku": "SKU-009",
+      "quantity": 225
+    }
+  },
+  {
+    "id": "E10",
+    "task": "extract",
+    "text": "Vendor confirmation: SKU-010; quantity: 250.",
+    "expected": {
+      "sku": "SKU-010",
+      "quantity": 250
+    }
+  },
+  {
+    "id": "C01",
+    "task": "classify",
+    "text": "Shipment update 1: delay_days: 0",
+    "expected": {
+      "status": "on_time"
+    }
+  },
+  {
+    "id": "C02",
+    "task": "classify",
+    "text": "Shipment update 2: delay_days: 1",
+    "expected": {
+      "status": "delayed"
+    }
+  },
+  {
+    "id": "C03",
+    "task": "classify",
+    "text": "Shipment update 3: delay_days: 3",
+    "expected": {
+      "status": "delayed"
+    }
+  },
+  {
+    "id": "C04",
+    "task": "classify",
+    "text": "Shipment update 4: delay_days: 0",
+    "expected": {
+      "status": "on_time"
+    }
+  },
+  {
+    "id": "C05",
+    "task": "classify",
+    "text": "Shipment update 5: delay_days: 7",
+    "expected": {
+      "status": "delayed"
+    }
+  },
+  {
+    "id": "C06",
+    "task": "classify",
+    "text": "Shipment update 6: delay_days: 0",
+    "expected": {
+      "status": "on_time"
+    }
+  },
+  {
+    "id": "C07",
+    "task": "classify",
+    "text": "Shipment update 7: delay_days: 2",
+    "expected": {
+      "status": "delayed"
+    }
+  },
+  {
+    "id": "C08",
+    "task": "classify",
+    "text": "Shipment update 8: delay_days: 14",
+    "expected": {
+      "status": "delayed"
+    }
+  },
+  {
+    "id": "C09",
+    "task": "classify",
+    "text": "Shipment update 9: delay_days: 0",
+    "expected": {
+      "status": "on_time"
+    }
+  },
+  {
+    "id": "C10",
+    "task": "classify",
+    "text": "Shipment update 10: delay_days: 5",
+    "expected": {
+      "status": "delayed"
+    }
+  },
+  {
+    "id": "D01",
+    "task": "decision",
+    "text": "Inventory review: inventory: 100; reorder_point: 100",
+    "expected": {
+      "action": "no_order"
+    }
+  },
+  {
+    "id": "D02",
+    "task": "decision",
+    "text": "Inventory review: inventory: 99; reorder_point: 100",
+    "expected": {
+      "action": "replenish"
+    }
+  },
+  {
+    "id": "D03",
+    "task": "decision",
+    "text": "Inventory review: inventory: 0; reorder_point: 100",
+    "expected": {
+      "action": "replenish"
+    }
+  },
+  {
+    "id": "D04",
+    "task": "decision",
+    "text": "Inventory review: inventory: 300; reorder_point: 20",
+    "expected": {
+      "action": "no_order"
+    }
+  },
+  {
+    "id": "D05",
+    "task": "decision",
+    "text": "Inventory review: inventory: 10; reorder_point: 11",
+    "expected": {
+      "action": "replenish"
+    }
+  },
+  {
+    "id": "D06",
+    "task": "decision",
+    "text": "Inventory review: inventory: 80; reorder_point: 70",
+    "expected": {
+      "action": "no_order"
+    }
+  },
+  {
+    "id": "D07",
+    "task": "decision",
+    "text": "Inventory review: inventory: 1; reorder_point: 1",
+    "expected": {
+      "action": "no_order"
+    }
+  },
+  {
+    "id": "D08",
+    "task": "decision",
+    "text": "Inventory review: inventory: 25; reorder_point: 26",
+    "expected": {
+      "action": "replenish"
+    }
+  },
+  {
+    "id": "D09",
+    "task": "decision",
+    "text": "Inventory review: inventory: 500; reorder_point: 400",
+    "expected": {
+      "action": "no_order"
+    }
+  },
+  {
+    "id": "D10",
+    "task": "decision",
+    "text": "Inventory review: inventory: 5; reorder_point: 50",
+    "expected": {
+      "action": "replenish"
+    }
+  }
+]

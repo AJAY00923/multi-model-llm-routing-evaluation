@@ -1,0 +1,5 @@
+# Design notes
+
+The request schema bounds text length and validates the task, strategy, budget and prompt version. Registry metadata is illustrative. Candidate selection is deterministic and stable on ties. The provider callable is injectable for failure tests. Validation checks task-specific fields and allowed values. It does not guarantee semantic truth; the independent expected-output evaluator checks that separately. The fixed baseline and alternative strategies use the same parser intentionally to isolate policy behavior. The benchmark runs 30 cases per configuration; repeated configurations are not independent datasets. No inference tokens or paid costs are fabricated.
+
+The standalone OpenRouter adapter is opt-in, bounded to one request, and validates its response. It does not participate in the offline router. A production extension would add measured per-task registry statistics, adapters with uniform usage records, cumulative spending controls, retry/backoff, trace persistence and held-out evaluation sets.

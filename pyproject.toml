@@ -1,0 +1,16 @@
+[project]
+name = "multi-model-llm-routing-evaluation"
+version = "0.1.0"
+description = "Offline-first model routing and supply-chain evaluation laboratory"
+requires-python = ">=3.12,<3.14"
+dependencies = ["pydantic>=2.9,<3", "fastapi>=0.115,<1", "uvicorn>=0.30,<1", "httpx>=0.27,<1"]
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+[tool.hatch.build.targets.wheel]
+packages = ["src/llm_router"]
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
